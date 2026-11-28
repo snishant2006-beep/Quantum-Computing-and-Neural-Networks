@@ -1,1 +1,2 @@
 # Quantum-Computing-and-Neural-Networks
+The point of this repository is to store code for various quantum circuits and neural networks. So far it only includes a simple 1 hidden layer neural network to classify handwritten digit images.
