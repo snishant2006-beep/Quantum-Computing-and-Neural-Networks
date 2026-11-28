@@ -19,8 +19,8 @@ Y_test = torch.tensor(data_test[:1000, 0], dtype=torch.long)
 class NeuralNetwork(nn.Module):
     def __init__(self):
         super().__init__()
-        self.W1 = nn.Linear(784, 10)
-        self.W2 = nn.Linear(10, 10)
+        self.W1 = nn.Linear(784, 128)
+        self.W2 = nn.Linear(128, 10)
 
     def forward(self, X):
         A1 = torch.relu(self.W1(X))
